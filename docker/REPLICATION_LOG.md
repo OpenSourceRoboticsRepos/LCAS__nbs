@@ -80,7 +80,8 @@ use than a random-frontier baseline, and localizes the tags) is reproduced on th
 
 ## How to reproduce
 ```
-cd /data/ecervera/OSRR/RAL/2020/repos/LCAS__nbs
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/LCAS__nbs.git
+cd LCAS__nbs
 docker build --progress=plain -t osrr/lcas__nbs:demo .
 docker run --rm --name osrr_nbs osrr/lcas__nbs:demo
 # options: -e DEMO_MAPS="inbeng inb3123 inbatrium ncfm orebro" -e W="0 0 0 1 0" -e TAGCFG=0
