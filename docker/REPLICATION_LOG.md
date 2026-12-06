@@ -4,23 +4,23 @@ year: 2020
 repo: LCAS__nbs
 url: https://github.com/LCAS/nbs
 commit: 6341e2c
-paper: Next-Best-Sense: A Multi-Criteria Robotic Exploration Strategy for RFID Tags Discovery
+paper: "Next-Best-Sense: A Multi-Criteria Robotic Exploration Strategy for RFID Tags Discovery"
 languages: C++
-ros: none at runtime (ROS Melodic used only as library provider: grid_map, cv_bridge)
+ros: "none at runtime (ROS Melodic used only as library provider: grid_map, cv_bridge)"
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/run_demo.sh
 base_image: ros:melodic-ros-base-bionic
-gpu_required: no
+gpu_required: "no"
 data: bundled (5 PGM maps, 3 RFID tag layouts each)
 demo: NBS (MCDM) planner and random-frontier baseline explore INB_ENG and INB_3123 maps to 99% coverage with simulated RFID reader, report distance/battery/tag-localization accuracy
 run_command: docker build --progress=plain -t osrr/lcas__nbs:demo . && docker run --rm --name osrr_nbs osrr/lcas__nbs:demo
 result: success
-result_detail: 4 runs all reached 99% coverage; NBS travelled 678/493 cells (battery 83.8%/87.7%) vs random frontier 1963/1190 cells (44.7%/62.3%) on INB_ENG/INB_3123; tag belief accuracy 1.0; RESULT: PASS
+result_detail: "4 runs all reached 99% coverage; NBS travelled 678/493 cells (battery 83.8%/87.7%) vs random frontier 1963/1190 cells (44.7%/62.3%) on INB_ENG/INB_3123; tag belief accuracy 1.0; RESULT: PASS"
 fixes: switched from Noetic to Melodic (code uses OpenCV3 CV_LOAD_IMAGE_UNCHANGED, removed in OpenCV 4); refreshed expired ROS apt signing key; built only the 3 main targets (no tests)
 image_size: 1.87 GB
 build_minutes: 2
 work_minutes: 15
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
